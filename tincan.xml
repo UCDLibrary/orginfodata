@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<tincan xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns="http://projecttincan.com/tincan.xsd">
+  <activities>
+    <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise" type="http://adlnet.gov/expapi/activities/course">
+      <name lang="en-US">Organising Your Information and Data</name>
+      <description lang="en-US">Learning how to organise your digital information and data in an effective manner is an essential skill that you will use throughout your time in university and in your professional career.At the end of this &lt;strong&gt;15 minute tutorial&amp;nbsp;&lt;/strong&gt;you will be able to:&lt;ul&gt;&lt;li&gt;Give your project files useful names&amp;nbsp;&lt;/li&gt;&lt;li&gt;&amp;nbsp;Create helpful folder structures for your assignments or projects&lt;/li&gt;&lt;li&gt;Apply effective version control to your files&lt;/li&gt;&lt;/ul&gt;Click on the Start Tutorial button above to begin.&lt;br&gt;</description>
+      <launch lang="en-US">index.html</launch>
+    </activity>
+      <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/dZqyvqIcQ3XmACD3a4dPQREpNuVAgF9Z" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Lesson Navigation and Accessibility Features/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/QMiyF4PB3mDTzq8RItIztR1O27_7yhYr" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Introduction/section</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/klGH2MBRzpFHV_qaHzS9yr-sXr-SLhcm" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Welcome to Organising Your Information/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/HdNg9Iom1YfzRETxN9iN56mBybuQINce" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Naming your files and folders/section</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/DJ2AgiK4PctZ3zgKjVLlMhrtn2G5xdzz" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Naming your files/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/DZlkDYJbtglqCCW3uyVXLzoj3-NOQM7Z" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Organising Your Files and Folders/section</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/ZL9gYBRa5-fI7Q8upa5O7klfURSA0MuS" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Folder Structure/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/BSUsgmv6Px3orQfTJ4vr8aApJhpqf4lX" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Version Control/section</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/JFMWTgzT_NulZc7rXYtiiocyZILhlYfP" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Managing File Versions/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/IgRqgQsqzPSZb99LjL87wxB-su-os54q" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Summary/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/lzyaJfx4j2TpwoA-_bRjaJH-fjP5QiyI" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Quiz/quiz</name>
+      <description lang="en-US">After completing all sections in this Organising Your Information and Data tutorial, you are now ready to answer our quiz questions. The questions will test your knowledge of ways to organise files and folders for your assignments or projects. You may want to take this opportunity to review the material in the tutorial.</description>
+    </activity>
+                                  
+<activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/lzyaJfx4j2TpwoA-_bRjaJH-fjP5QiyI/cle34l5fw00942a6gj8lmnybo" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Is this a good example of folder organisation?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cle34l5fw00962a6gh8xhm8lm</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cle34l5fw00952a6gb1reu3k6</id>
+    <description lang="en-US">YES</description>
+  </component>
+    <component>
+    <id>choice_cle34l5fw00962a6gh8xhm8lm</id>
+    <description lang="en-US">NO</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/lzyaJfx4j2TpwoA-_bRjaJH-fjP5QiyI/cle34l5fw00972a6gs5g2w4ij" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Which of the following is a good filename?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cle34l5fw009a2a6gdou6k3ax</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cle34l5fw00982a6gxa1sl9kt</id>
+    <description lang="en-US">Assignment to submit.doc&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cle34l5fw009a2a6gdou6k3ax</id>
+    <description lang="en-US">2022-09-13 Mod001 Assignment 2 JH.doc&amp;nbsp;</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/lzyaJfx4j2TpwoA-_bRjaJH-fjP5QiyI/cle34toa200bu2a6gnyzvqqvs" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Which of the following is a good filename?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cle34toa300bv2a6g8g0jub6h</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cle34toa300bv2a6g8g0jub6h</id>
+    <description lang="en-US">2022-09-13 RS team meeting agenda.doc&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cle34toa300bw2a6gouskn6kj</id>
+    <description lang="en-US">Agenda.doc&amp;nbsp;</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/lzyaJfx4j2TpwoA-_bRjaJH-fjP5QiyI/cle38eeex00072a6ud330qtsj" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Is this a good example of folder organisation?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cle38eeex00082a6uy5dwven0</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cle38eeex00082a6uy5dwven0</id>
+    <description lang="en-US">YES</description>
+  </component>
+    <component>
+    <id>choice_cle38eeex00092a6uruu6devb</id>
+    <description lang="en-US">NO</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/lzyaJfx4j2TpwoA-_bRjaJH-fjP5QiyI/cle34wnhw00bx2a6gg1wep5u1" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Which of the following is a good filename?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cle34wnhw00bz2a6gijgmt03t</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cle34wnhw00by2a6gnquvk9t0</id>
+    <description lang="en-US">Experiment 1.xls&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cle34wnhw00bz2a6gijgmt03t</id>
+    <description lang="en-US">Mod003 experiment 1 raw data.xls&amp;nbsp;</description>
+  </component>
+    </choices>
+  </activity>
+                              
+<activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/lzyaJfx4j2TpwoA-_bRjaJH-fjP5QiyI/cle34yocp00c02a6goi5cmnf4" type="http://adlnet.gov/expapi/activities/cmi.interaction">
+  <name lang="en-US">Which of the following is a good filename?</name>
+  <description lang="en-US"></description>
+  <interactionType>choice</interactionType>
+  <correctResponsePatterns>
+    <correctResponsePattern>choice_cle34yocp00c12a6gqsenitb7</correctResponsePattern>
+    </correctResponsePatterns>
+    <choices>
+    <component>
+    <id>choice_cle34yocp00c12a6gqsenitb7</id>
+    <description lang="en-US">Mod001 joint presentation v4.ppt&amp;nbsp;</description>
+  </component>
+    <component>
+    <id>choice_cle34yocp00c22a6g9xk4hsm0</id>
+    <description lang="en-US">Final presentation use this one.ppt&amp;nbsp;</description>
+  </component>
+    </choices>
+  </activity>
+                      <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/uwZ1fLhBcx9uQhRuBINRXkcayAZ1Mtwe" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">End of Tutorial/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+          <activity id="http://KbQ-eKiaUcOadUva_KBMoahV0zZrMj6i_rise/qg-CYlsTZcTZJ8l2F7Oy2Lwf8BK1rMeV" type="http://adlnet.gov/expapi/activities/module">
+      <name lang="en-US">Acknowledgements/blocks</name>
+      <description lang="en-US"></description>
+    </activity>
+        </activities>
+</tincan>
